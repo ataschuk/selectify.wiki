@@ -1,0 +1,39 @@
+- Started the project on Jun 1st
+
+### Spotipy
+- Started by using the spotipy library
+    - Struggled to read the Spotipy documentation at first
+    - Struggled with understanding Spotify's API documentation
+        - Learning and understanding the different auth flows and which was best for me
+        - Learning how API keys, tokens, requests, etc. work with Spotify
+        - Learned the basics of API security (e.g., the use of client secrets and client keys)
+- At the time, I thought the Spotipy library would be enough for the program and all that was left was to figure out how to host the website
+    - Learned that this was not the case.
+    - The program I had at the time would require the users to use their own client id and secret.
+    - I knew nothing about server hosting or how to properly get the program working remotely. Part of the problem was that I felt like Spotipy wasn't flexible enough with what I wanted to do(?) so I decided to ditch it and manually authenticate the users myself
+
+### Manual auth
+- Learned about Flask
+- Followed Spotify's authentication documentation. This was hard because it was all in JavaScript which I didn't understand and was trying to write it in Python.
+- Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), and [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example) were all huge helps in learning and understanding this.
+- Learned about GET and POST requests
+- Learned basic HTML and how Flask works with it.
+- Learned about cookies and sessions and how info is stored from users 
+- Eventually, got the program working locally on my laptop.
+    - Next was figuring out how/where to host it for others. 
+
+### Hosting
+- The decision to host from a cloud service or to host from a locally device changed **a lot** during this time. 
+- My first plan was to host it via GitHub Pages. 
+- Spent a lot of time trying to figure it out and although I didn't end up using it, I learned quite a bit from it:
+    - What GitHub Pages is and what it can do
+    - Jekyll and what it is used for
+    - Static vs. Dynamic HTML pages
+- Next, tried Ras Pi. Couldn't get it to update. Did learn about what port forwarding is.
+- Went on and looked into various cloud hosting services like AWS, firebase, supabase, Google Cloud, etc.
+    - None of them seem to have what I was looking for or were too advanced for what I was doing.
+- Decided to go back to my Rpi and give it another try. Wiped the old software and replaced it with the latest version. Started to learn about local hosting and how to do it. Learned about Apache, Ubuntu, Wordpress, and XAMPP. 2 issues: 1) With a lot of the tutorials, they kept talking about database management which turned me away because I didn't think I needed that at the time (I ended up being right). 2) My rpi is from 2017 and has 1 GB of ram. This resulted in the 60% of the pi's ram usage going towards running the OS and doing anything else was very slow and not really possible.
+- Went back and looked into cloud hosting again- finally settled on using supabase. It was also at this time that I had the thought that I would need a place to store user data such as their username, access token and refresh token. Started to learn how to use supabase and it's built-in Postgres database. Got to a point where the database was too confusing for me to understand and use so I decided to go back to locally hosting the website, but instead on my laptop this time. 
+- I started watching tutorials on how to use MySQL with Python so that I could host the database from my laptop as well. A bit into these tutorials is when I realized that I don't need a database for user info because Spotify stores that data for me and checks it when GET and POST requests are made. 
+- Looked into how to port forward to my website. 
+- After confusion because of how our wifi is setup, got the port forwarding to work. However, learned about static vs. dynamic ip addresses and that since our wifi has a dynamic ip, I have to set up a DDNS service for the website. This is currently where i'm at.
