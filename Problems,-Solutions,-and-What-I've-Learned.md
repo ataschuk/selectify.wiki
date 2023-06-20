@@ -15,7 +15,7 @@
 ### Manual auth
 - Learned about Flask
 - Followed Spotify's authentication documentation. This was hard because it was all in JavaScript which I didn't understand and was trying to write it in Python.
-- Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), and [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example) were all huge helps in learning and understanding this.
+- Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example), and [Tony Teaches Tech](https://www.youtube.com/@TonyTeachesTech) were all huge helps in learning and understanding this.
 - Learned about GET and POST requests
 - Learned basic HTML and how Flask works with it.
 - Learned about cookies and sessions and how info is stored from users 
