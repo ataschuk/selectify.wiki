@@ -38,5 +38,6 @@
 - After confusion because of how our WIFI is setup, got the port forwarding to work. However, learned about static vs. dynamic ip addresses and that since our WIFI has a dynamic ip, I have to set up a DDNS service for the website. 
 - After researching about SSL/TLS certificates I realized that first I should deploy my website through a WSGI server just as the terminal warns me to every time I run my app.py file. I looked into various ways of doing this like using Guinicorn and NGINX and mod_wsgi and Apache.
 - Realized that Windows' command-line is PowerShell and that it isn't as compatible as something like Linux, Bash or Zsh.
-- New plan is to host the website from either my Mac or a virtual environment and useGuinicorn and NGINX until I get a ras pi with enough ram to function.
+- New plan is to host the website from either my Mac or a virtual environment and use Guinicorn and NGINX until I get a ras pi with enough ram to function.
     - I'll probably choose the latter since understanding how to use a virtual env will be very good.
+- Managed to purchase a new Raspberry PI 4 so I'll use that to host the website once it comes in. Now that I've learned more about virtual environments, I'm going to set up my PI so that it is headless and control it from my mac. On my PI, i'm going to install a Ubuntu (probably) virtual environment to host the website from. 
