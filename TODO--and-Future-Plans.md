@@ -1,9 +1,11 @@
 ### TODO
-1. Learn and setup a virtual environment on my laptop
-2. Learn and use Guinicorn as a WSGI server and NGINX as a proxy server
-3. Get a SSL/TLS certificate for my domain so that HTTPS is set up
-4. Set up DDNS to make website available everywhere.
-5. Learn more about HTML and CSS to clean website up and make it look better
+**Once the PI comes in:**
+1. Setup the PI to be headless and controlled from my Mac
+2. Setup a Ubuntu virtual environment on the PI
+3. Learn and use Guinicorn as a WSGI server and NGINX as a proxy server inside virtualenv
+4. Get a SSL/TLS certificate for my domain so that HTTPS is set up
+5. Set up DDNS to make website available everywhere.
+6. Learn more about HTML and CSS to clean website up and make it look better
 
 ### Features to add:
 - After album is chosen, ask user if they would like to listen to the album. If yes, open Spotify and start playing it. Also have option to reroll album pick.
