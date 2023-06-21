@@ -10,3 +10,5 @@
 - Option to have random album from top 100 Spotify artists chosen at random.
 - Option to select your own artist and have one of their albums chosen at random
 - Option have have random album from top 100 albums of all time list chosen
+- About page
+
