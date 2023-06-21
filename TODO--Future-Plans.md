@@ -1,0 +1,11 @@
+1. Learn and setup a virtual environment on my laptop
+2. Learn and use Guinicorn as a WSGI server and NGINX as a proxy server
+3. Get a SSL/TLS certificate for my domain so that HTTPS is set up
+4. Set up DDNS to make website available everywhere.
+5. Learn more about HTML and CSS to clean website up and make it look better
+
+###### Features to add:
+- After album is chosen, ask user if they would like to listen to the album. If yes, open Spotify and start playing it. Also have option to reroll album pick.
+- Option to have random album from top 100 Spotify artists chosen at random.
+- Option to select your own artist and have one of their albums chosen at random
+- Option have have random album from top 100 albums of all time list chosen
