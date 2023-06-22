@@ -41,3 +41,4 @@
 - New plan is to host the website from either my Mac or a virtual environment and use Guinicorn and NGINX until I get a ras pi with enough ram to function.
     - I'll probably choose the latter since understanding how to use a virtual env will be very good.
 - Managed to purchase a new Raspberry PI 4 so I'll use that to host the website once it comes in. Now that I've learned more about virtual environments, I'm going to set up my PI so that it is headless and control it from my mac. On my PI, i'm going to install a Ubuntu (probably) virtual environment to host the website from. 
+- Considered using Docker rather than a venv, but decided against it because there is a larger learning curve for it that I don't want to face right now. Since it's designed for more advanced applications, using it probably wouldn't have any major differences compared to a venv for my project.
