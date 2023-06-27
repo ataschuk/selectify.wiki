@@ -1,6 +1,7 @@
 ### TODO
 **Once the PI comes in:**
-1. Setup the PI to be headless and controlled from my Mac
+1. ~~Setup the PI to be headless and controlled from my Mac~~
+2. Get the website working locally from the pie and set up port forwarding and everything else.
 2. Learn and use Guinicorn as a WSGI server and NGINX as a proxy server inside of a Python vevn to deploy app
 3. Get a SSL/TLS certificate for my domain so that HTTPS is set up
 4. Set up DDNS to make website available everywhere.
