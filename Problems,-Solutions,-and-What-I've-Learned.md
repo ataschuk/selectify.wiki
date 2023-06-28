@@ -45,3 +45,4 @@
 - There aren't very many type-2 hypervisors that have support for the Raspberry PI os (e.g., virtualbox) so I was planning to just not use a virtual environment at all. Then I learned that Python has its own module named "venv" that can be used to create virtual environments for Python apps which I plan to use.
 - The rasp pi 4 came in today (6/26). I set it up and can ssh into it from my mac. I downloaded the OS version that includes a GUI. 
 - Finally got the website working locally on my pi through a venv. an issue i've run into is that sometimes the pi connects directly to the xfinity gateway and sometimes it connects to the eero instead. This completely messed up my ability to ssh into the pi. 
+- Learned that venv doesn't have root privileges so I need to set up nginx to be able to port forward the app. 
