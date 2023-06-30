@@ -46,3 +46,4 @@
 - The rasp pi 4 came in today (6/26). I set it up and can ssh into it from my mac. I downloaded the OS version that includes a GUI. 
 - Finally got the website working locally on my pi through a venv. an issue i've run into is that sometimes the pi connects directly to the xfinity gateway and sometimes it connects to the eero instead. This completely messed up my ability to ssh into the pi. 
 - Learned that venv doesn't have root privileges so I need to set up nginx to be able to port forward the app. 
+- After an annoying amount of time, i finally got Gunicorn and nginx properly configured (6/29). Only works locally because I don't have DDNS set up yet. Will Have to re-config when I set up SSL certification.
