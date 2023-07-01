@@ -3,11 +3,10 @@
 1. ~~Setup the PI to be headless and controlled from my Mac~~
 2. ~~Get the website working locally from the pi and set up port forwarding and everything else.~~
     - Fix callback pages.
-3. Set up DDNS to make website available to everyone.
-4. Learn and use Guinicorn as a WSGI server and NGINX as a proxy server inside of a Python vevn to deploy app
-5. Get a SSL/TLS certificate for my domain so that HTTPS is set up
-6. Set up DDNS to make website available everywhere.
-7. Learn more about HTML and CSS to clean website up and make it look better
+3. ~~Learn and use Guinicorn as a WSGI server and NGINX as a proxy server inside of a Python vevn to deploy app~~
+4. Get a SSL/TLS certificate for my domain so that HTTPS is set up- make sure to updage nginx sites-available and sites-enabled to correct port. Also correct the port forwarding port in xfinity app.
+5. Set up DDNS to make website available everywhere.
+6. Learn more about HTML and CSS to clean website up and make it look better
 
 ### Features to add:
 - After album is chosen, ask user if they would like to listen to the album. If yes, open Spotify and start playing it. Also have option to reroll album pick.
