@@ -2,7 +2,7 @@
 **Once the PI comes in:**
 1. ~~Setup the PI to be headless and controlled from my Mac~~
 2. ~~Get the website working locally from the pi and set up port forwarding and everything else.~~
-    - Fix callback pages.
+    - ~~Fix callback pages.~~
 3. ~~Learn and use Guinicorn as a WSGI server and NGINX as a proxy server inside of a Python vevn to deploy app~~
 4. Get a SSL/TLS certificate for my domain so that HTTPS is set up- make sure to updage nginx sites-available and sites-enabled to correct port. Also correct the port forwarding port in xfinity app.
 5. Set up DDNS to make website available everywhere.
