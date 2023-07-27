@@ -1,5 +1,5 @@
 - Started the project on Jun 1st
-- Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example), [Tony Teaches Tech](https://www.youtube.com/@TonyTeachesTech), and [NetworkChuck](https://www.youtube.com/@NetworkChuck) were all huge helps in learning and understanding this.
+- Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example), [Tony Teaches Tech](https://www.youtube.com/@TonyTeachesTech), [NetworkChuck](https://www.youtube.com/@NetworkChuck), and [Tech With Tim](https://www.youtube.com/watch?v=4nzI4RKwb5I) were all huge helps in learning and understanding this.
 ### Spotipy
 - Started by using the spotipy library
     - Struggled to read the Spotipy documentation at first
