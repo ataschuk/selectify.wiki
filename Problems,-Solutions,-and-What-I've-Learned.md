@@ -53,4 +53,4 @@
 ### Front-end Dev
 - Started working on cleaning up the page. Changed the background color, text color, text size, text location, and added a login button.
 - Added a Bootstrap navbar that will be on every page (e.g., home page, about page, etc.) via template inheritance with HTML.
-- Worked on displaying the selected album.
+- Worked on displaying the selected album. The website is now only loading on devices that aren't connected to my WiFi (i.e., my phone).
