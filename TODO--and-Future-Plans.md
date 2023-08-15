@@ -8,7 +8,6 @@
 5. ~~Set up DDNS to make website available everywhere.~~
 6. Learn more about HTML and CSS to clean website up and make it look better
 7. - After album is chosen, ask user if they would like to listen to the album. If yes, open Spotify and start playing it. Also have option to reroll album pick.
-8. Button to get a new album from saved list
 
 ### Features to add (if/when i recreate this with a different framework:
 
