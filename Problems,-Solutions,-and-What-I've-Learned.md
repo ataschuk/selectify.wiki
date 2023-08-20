@@ -1,3 +1,4 @@
+- This is my first "large" project.
 - I started this project on Jun 1, 2023 and finished it on Aug 18, 2023.
 - I went into this project knowing basic Python, but knew nothing about front or backend development, HTML, CSS, etc.
 -  Chat GPT, Stack overflow, [Receiptify's source code](https://github.com/michellexliu/receiptify), [Shreyas Jaganmohan's Spotify Flask Authentication Example](https://github.com/drshrey/spotify-flask-auth-example), [Tony Teaches Tech](https://www.youtube.com/@TonyTeachesTech), [NetworkChuck](https://www.youtube.com/@NetworkChuck), and [Tech With Tim](https://www.youtube.com/watch?v=4nzI4RKwb5I) were all huge helps in learning and understanding this.
